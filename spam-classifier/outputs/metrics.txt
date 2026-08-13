@@ -1,0 +1,15 @@
+=== Model comparison ===
+Naive Bayes: acc=0.9803 prec=0.9922 rec=0.8591 f1=0.9209
+Linear SVM: acc=0.9848 prec=0.9342 rec=0.9530 f1=0.9435
+
+Best model: Linear SVM
+
+=== Classification report (best model) ===
+              precision    recall  f1-score   support
+
+         ham     0.9927    0.9896    0.9912       966
+        spam     0.9342    0.9530    0.9435       149
+
+    accuracy                         0.9848      1115
+   macro avg     0.9635    0.9713    0.9674      1115
+weighted avg     0.9849    0.9848    0.9848      1115
